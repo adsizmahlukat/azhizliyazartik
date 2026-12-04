@@ -1,4 +1,4 @@
-[TR]
+##[TR]
 
 # Özellikler
 
@@ -29,7 +29,7 @@ Ancak şahsıma ait bu ismi (AzHızlıYazArtık), kendi adınıza kullanamazsın
 [Hata Bildirmek veya Fikir İletmek İçin] -> "birbaskaalemdeyim@gmail.com"
 
 
-[ENG]
+##[ENG]
 
 # Features
 
