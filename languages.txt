@@ -1,0 +1,24 @@
+worldTR = [
+    "ada", "ala", "dal", "kal", "sal",
+    "kasa", "lale", "kale", "masa", "yasa",
+    "kafa", "elma", "selam", "kalem", "kelam",
+    "kemal", "melek", "yemek", "emek", "alem",
+    "akıl", "sakin", "kesin", "metin", "serin",
+    "derin", "narin", "yarın", "kadın", "yakın",
+    "bakın", "takım", "bakım", "adım", "adam",
+    "zaman", "saman", "yaman", "liman", "orman",
+    "evet", "neden", "beden", "maden", "kader",
+    "keder", "haber", "biber", "şeker", "teker",
+    "erken", "yelken", "destek", "istek", "gerçek",
+    "erkek", "ekmek", "ilmek", "bilmek", "gelmek"
+]
+
+worldENG = [
+    "sky", "try", "cup", "map", "old", "run", "bed", "shy",
+    "add", "key", "hot", "eat", "bag", "way", "bad", "cry",
+    "box", "law", "new", "get", "air", "fun", "big", "cut",
+    "car", "day", "sad", "use", "art", "job", "wet", "ask", "cat",
+    "eye", "low", "pay", "dog", "man", "dry", "buy", "sun", "mad",
+    "fly", "see", "far", "win", "sit", "fat", "fix", "act", "end",
+    "cold", "easy", "fast", "good", "hard", "late", "rich", "help", "boy"
+]
